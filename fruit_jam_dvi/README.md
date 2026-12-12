@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Fruit Jam DVI — Multi-Lingual AAC Demo (legacy standalone)
 
 > **Legacy.** This is the original self-contained 8-button language-cycling

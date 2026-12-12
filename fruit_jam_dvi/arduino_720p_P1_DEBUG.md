@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # P1' debug — vendored Doom HSTX framebuffer breaks USB on Arduino
 
 **Status:** open, blocked, paused 2026-05-09.

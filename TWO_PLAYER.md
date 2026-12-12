@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # T-Rex's Rubber Chicken Challenge — Two-Player Mode
 
 A real-time head-to-head race built on the AAC Trainer

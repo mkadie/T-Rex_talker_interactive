@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Custom CircuitPython firmware — add 1280×720 to `picodvi`
 
 **Status:** active plan, replacing the abandoned Arduino approach (see `arduino_720p_PLAN.md` and `arduino_720p_P1_DEBUG.md` for that history; the `fruit_jam_hstx/` directory is archived in place).

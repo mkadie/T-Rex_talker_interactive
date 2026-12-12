@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # `fruit_jam_hstx/` — archived
 
 **Status:** archived 2026-05-10. **Do not build or flash from this directory.**

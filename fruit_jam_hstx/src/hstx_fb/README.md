@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # `src/hstx_fb/` — vendored HSTX DVI framebuffer driver
 
 `Framebuffer_RP2350.c` drives the RP2350's HSTX peripheral to produce a

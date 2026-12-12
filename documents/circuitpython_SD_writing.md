@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Writing files to a CircuitPython SD card from the host (Fruit Jam / RP2350)
 
 How to copy large content (audio packs, images, data) **directly from a PC**

@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Arduino 720p Port — Plan
 
 **Status:** draft, not started.

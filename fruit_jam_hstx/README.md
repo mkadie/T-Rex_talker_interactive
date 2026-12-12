@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # Fruit Jam HSTX 720p Demo (Arduino)
 
 Arduino C++ port of the multi-lingual AAC demo, targeting **true 1280×720 60 Hz HDMI** output via the RP2350's HSTX peripheral. Replaces the CircuitPython demo at [`../fruit_jam_dvi/`](../fruit_jam_dvi/), which is capped at 720×400 by CircuitPython's built-in `picodvi` module.

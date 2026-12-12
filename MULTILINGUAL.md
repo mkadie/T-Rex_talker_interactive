@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # T-Rex Talker — Multi-Lingual Language Pack System
 
 Documentation for the multi-lingual language switching feature, including

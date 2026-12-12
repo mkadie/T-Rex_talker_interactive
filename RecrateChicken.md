@@ -1,3 +1,5 @@
+> **Unreviewed ADHD slop / Brain Dump post AI assistant pass**
+
 # RecrateChicken.md — Maker-Faire Chicken Challenge Setup Runbook (Linux)
 
 > **Historical runbook (rotary-encoder build).** This captures the original
